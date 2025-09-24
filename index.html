@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieBay</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+    <script defer src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <section id="nav">
+        <div class="logo"><img src="logo.png" alt="logo">FoodieBay</div>
+        <div class="list">
+            <ul>
+                <li><a href="#home" class="nav-link">HOME</a></li>
+                <li><a href="#menu" class="nav-link">MENU</a></li>
+                <li><a href="#contact" class="nav-link">CONTACT US</a></li>
+            </ul>
+        </div>
+        <div class="icons">
+            <!-- Signup Modal -->
+<div id="signupModal" class="modal">
+  <div class="modal-content">
+    <span class="closesignup">&times;</span>
+    <h2>Signup</h2>
+    <input type="text" placeholder="Username" id="signupUsername" />
+    <input type="password" placeholder="Password" id="signupPassword" />
+    <button id="signupFormBtn">Signup</button>
+  </div>
+</div>
+
+            <button id="darkModeToggle"><i class="fas fa-moon"></i></button>
+            <button id="cartBtn"><i class="fas fa-shopping-cart"></i><span id="cartCount">0</span></button>
+            <button id="loginBtn">Login</button>
+            <button id="signupBtn">Signup</button>
+
+        </div>
+    </section>
+
+    <!-- Banner Section -->
+    <section id="home">
+        <div class="main1">
+            It's not just Food, It's an experience.
+        </div>
+        <div class="slider" style="--quantity: 6">
+            <div class="item" style="--position: 1">
+                <img src="pizza.png" alt="pizza">
+            </div>
+            <div class="item" style="--position: 2">
+                <img src="roll.png" alt="roll">
+            </div>
+            <div class="item" style="--position: 3">
+                <img src="burger.png" alt="burger">
+            </div>
+            <div class="item" style="--position: 4">
+                <img src="cold coffee.png" alt="coffee">
+            </div>
+            <div class="item" style="--position: 5">
+                <img src="noodless.png" alt="noodles">
+            </div>
+            <div class="item" style="--position: 6">
+                <img src="coldrink.png" alt="drink">
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Menu Cards Section -->
+    <section id="menu" class="menu-section">
+        <h2>Our Delicious Menu</h2>
+        <div class="menu-cards">
+            <div class="menu-card">
+                <img src="pizza.png" alt="Pizza">
+                <h3>Cheese Burst Pizza</h3>
+                <p>₹199</p>
+                <button data-img="pizza.png">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="burger.png" alt="Burger">
+                <h3>Veggie Burger</h3>
+                <p>₹49</p>
+                <button data-img="burger.png">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="noodless.png" alt="Noodles">
+                <h3>Hakka Noodles</h3>
+                <p>₹129</p>
+                <button data-img="noodless.png">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="cold coffee.png" alt="Coffee">
+                <h3>Cold Coffee</h3>
+                <p>₹99</p>
+                <button data-img="cold coffee.png">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="Grilled Chicken.png" alt="Chicken">
+                <h3>Grilled Chicken</h3>
+                <p>₹199</p>
+                <button data-img="Grilled Chicken.png">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="burger and french fries combo.png" alt="Coffee">
+                <h3>burger and french fries combo</h3>
+                <p>₹99</p>
+                <button data-img="burger and french fries combo.png">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="french fries.png" alt="Coffee">
+                <h3>french fries</h3>
+                <p>₹49</p>
+                <button data-img="french fries.png">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="fruit salad.png" alt="Coffee">
+                <h3>fruit salad</h3>
+                <p>₹99</p>
+                <button data-img="fruit salad.png">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="roll.png" alt="Coffee">
+                <h3>Veg Roll</h3>
+                <p>₹50</p>
+                <button data-img="roll.png">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="pngwing.com (1).png" alt="Coffee">
+                <h3>Chesse Bread</h3>
+                <p>₹99</p>
+                <button data-img="pngwing (1).png">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="pngwing.com (2).png" alt="Coffee">
+                <h3>Taco with Sauces</h3>
+                <p>₹149</p>
+                <button data-img="pngwing.com (2).png">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="pngwing.com (4).png" alt="Coffee">
+                <h3>Veg leaves salad</h3>
+                <p>₹99</p>
+                <button data-img="pngwing.com (4).png">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Login Form Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Login</h2>
+            <input type="text" placeholder="Username">
+            <input type="password" placeholder="Password">
+            <button>Login</button>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+<div id="signupModal" class="modal">
+  <div class="modal-content">
+    <span class="closeSignup">&times;</span>
+    <h2>Signup</h2>
+    <input type="text" placeholder="Choose Username" id="signupUsername" />
+    <input type="password" placeholder="Choose Password" id="signupPassword" />
+    <button id="signupFormBtn">Create Account</button>
+  </div>
+</div>
+
+
+    <!-- Contact Section Placeholder -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: priyanka140905@gmail.com | Phone: +91-9555866047</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 FoodieBay. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
